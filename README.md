@@ -69,7 +69,7 @@ The import flow is deliberately one-directional: configuration and low-level fea
 Python 3.10+ is recommended.
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/QiGuan1920/scCGPM.git
 cd scCGPM
 
 python -m venv .venv
