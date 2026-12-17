@@ -73,8 +73,8 @@ git clone <YOUR_GITHUB_REPOSITORY_URL>
 cd scCGPM
 
 python -m venv .venv
-source .venv/bin/activate      # Linux/macOS
-# .venv\Scripts\activate       # Windows
+# source .venv/bin/activate      # Linux/macOS
+.venv\Scripts\activate       # Windows
 
 pip install -r requirements.txt
 ```
